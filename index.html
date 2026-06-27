@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ski Trip · Villa La Angostura 2026</title>
+<meta name="description" content="Nos vamos a esquiar a Villa La Angostura del 21 al 26 de julio de 2026. Dos casas en el Barrio Calfuco para juntarnos entre amigos y familia. ¿Te sumás?">
+<meta property="og:title" content="Ski Trip · Family & Friends — Villa La Angostura 2026">
+<meta property="og:description" content="Dos casas en el Barrio Calfuco, 21–26 julio 2026. ¿Te sumás?">
+<meta property="og:image" content="casa1/foto-01.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0f2630;--night-2:#16313d;--snow:#f3f7f9;--snow-soft:#fff;
+  --ice:#8fc1d4;--ember:#d9774a;--ember-deep:#b85a32;--ink:#15242b;--muted:#6c8090;--line:#dbe5ea;
+  --font-display:'Fraunces',Georgia,serif;--font-sans:'Inter',system-ui,sans-serif;--maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);color:var(--ink);background:var(--snow);-webkit-font-smoothing:antialiased;line-height:1.6}
+h1,h2,h3,.display{font-family:var(--font-display);font-weight:400;line-height:1.1}
+a{color:inherit}
+img{display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:600;color:var(--ember)}
+.center{margin-left:auto;margin-right:auto;text-align:center}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--snow);overflow:hidden}
+.hero__bg{position:absolute;inset:0;background:url(casa1/foto-01.jpg) center/cover;transform:scale(1.05)}
+.hero__scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,26,.55) 0%,rgba(8,20,26,.15) 35%,rgba(8,20,26,.85) 100%)}
+.hero__inner{position:relative;width:100%;padding-bottom:60px}
+.hero h1{font-size:clamp(2.8rem,8vw,6rem);margin:10px 0 6px;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.hero h1 .amp{color:var(--ice)}
+.hero__eyebrow{color:var(--ice)}
+.hero__sub{font-size:clamp(1rem,2vw,1.3rem);max-width:36ch;opacity:.95}
+.hero__dates{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:12px 22px;background:rgba(243,247,249,.12);backdrop-filter:blur(8px);border:1px solid rgba(243,247,249,.25);border-radius:100px;font-size:15px}
+.hero__scroll{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 30px;border-radius:100px;font-family:var(--font-sans);font-weight:600;font-size:15px;border:none;cursor:pointer;text-decoration:none;transition:transform .15s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:var(--ember);color:#fff}
+.btn--primary:hover{background:var(--ember-deep)}
+
+/* Secciones */
+section{padding:84px 0}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-head h2{font-size:clamp(2rem,4.5vw,3.2rem);margin:12px 0}
+.section-head p{color:var(--muted);font-size:1.1rem}
+.lede{font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.4;max-width:22ch}
+
+/* Contador */
+.counter-section{background:var(--night);color:var(--snow)}
+.counter{max-width:720px;margin:0 auto;text-align:center}
+.counter__big{display:flex;align-items:baseline;justify-content:center;gap:14px}
+.counter__num{font-family:var(--font-display);font-size:clamp(3.5rem,12vw,6rem);color:#fff;line-height:1}
+.counter__den{font-size:clamp(1.1rem,3vw,1.6rem);color:var(--ice)}
+.counter__bar{height:14px;background:rgba(255,255,255,.14);border-radius:100px;overflow:hidden;margin:24px 0 14px}
+.counter__bar>span{display:block;height:100%;background:linear-gradient(90deg,var(--ember),var(--ice));border-radius:100px}
+.counter__sub{color:#cddde4;font-size:1.05rem}
+.counter__sub strong{color:#fff}
+
+/* Split intro */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split .txt p{color:#4a5a64;font-size:1.05rem}
+
+/* Casa */
+.casa{padding:56px 0}
+.casa-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;margin-bottom:28px}
+.casa-hero--rev .casa-hero__media{order:2}
+.casa-hero__media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 24px 50px -28px rgba(15,38,48,.45)}
+.casa-hero__txt h2{font-size:clamp(2rem,4.2vw,2.9rem);margin:10px 0 4px}
+.casa__tag{color:var(--ember);font-weight:600;font-size:14px}
+.casa__resumen{margin-top:16px;font-size:1.12rem;color:#4a5a64;max-width:42ch}
+.highlights{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:22px}
+.highlights li{display:flex;align-items:center;gap:10px;font-size:15px;color:#44535d}
+.highlights .ic{font-size:20px;flex-shrink:0}
+
+/* Galería grilla */
+.gallery--grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery--grid img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;cursor:zoom-in;transition:filter .2s}
+.gallery--grid img:hover{filter:brightness(1.06)}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,16,20,.93);display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:88vh;border-radius:8px}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.12);color:#fff;border:none;width:52px;height:52px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb-prev{left:18px}.lb-next{right:18px}
+.lb-close{position:absolute;top:18px;right:22px;background:none;border:none;color:#fff;font-size:30px;cursor:pointer}
+.lb-count{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:#fff;opacity:.7;font-size:14px}
+
+/* Ubicación */
+.ubicacion{background:var(--night-2);color:var(--snow)}
+.ubicacion .section-head h2,.ubicacion h2{color:var(--snow)}
+.mapa{width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.12)}
+.distancias{list-style:none;display:grid;gap:10px;margin-top:8px}
+.distancias li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.distancias .v{color:var(--ice);font-weight:600}
+
+/* RSVP */
+.rsvp{background:var(--snow-soft)}
+.cta-card{max-width:620px;margin:0 auto;text-align:center;background:var(--night);color:var(--snow);border-radius:20px;padding:48px 40px;box-shadow:0 30px 60px -30px rgba(15,38,48,.4)}
+.cta-card p{font-size:1.05rem;color:#cddde4;margin-bottom:26px}
+.cta-steps{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:26px;font-size:14px;color:#9fb6c2}
+
+/* Footer */
+footer{background:var(--night);color:var(--ice);padding:40px 0;font-size:14px;text-align:center}
+
+@media(max-width:860px){
+  .split{grid-template-columns:1fr}
+  .casa-hero{grid-template-columns:1fr;gap:28px}
+  .casa-hero--rev .casa-hero__media{order:0}
+  .casa-hero__media img{aspect-ratio:16/10}
+  .gallery--grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:60px 0}.casa{padding:40px 0}
+}
+@media(max-width:520px){
+  .gallery--grid{grid-template-columns:1fr}
+  .highlights{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero__bg"></div>
+  <div class="hero__scrim"></div>
+  <div class="hero__inner">
+    <div class="wrap">
+      <span class="eyebrow hero__eyebrow">Villa La Angostura · Patagonia</span>
+      <h1>Ski Trip <span class="amp">·</span> Family &amp; Friends</h1>
+      <p class="hero__sub">Dos casas en el Barrio Calfuco para juntarnos a compartir en la Patagonia.</p>
+      <div class="hero__dates">📅 mar 21 jul → dom 26 jul · 5 noches · 2026</div>
+      <div style="margin-top:22px"><a href="#reservar" class="btn btn--primary wa">Reservar mi lugar</a></div>
+    </div>
+  </div>
+  <div class="hero__scroll">scroll ↓</div>
+</header>
+
+<!-- INVITACIÓN -->
+<section>
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <span class="eyebrow">La invitación</span>
+        <p class="lede display" style="margin:14px 0 0">Nos vamos a esquiar, todos juntos.</p>
+      </div>
+      <div class="txt">
+        <p style="font-size:1.1rem">Alquilamos dos casas en el Barrio Calfuco, una de las zonas más tranquilas y exclusivas de Villa La Angostura, a 15 minutos del Cerro Bayo. Nos vamos a esquiar, comer rico y juntarnos entre amigos y familia. ¿Te sumás?</p>
+        <p style="margin-top:14px">Del <strong>martes 21</strong> al <strong>domingo 26 de julio de 2026</strong>. Mirá las dos casas y pedí tu lugar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTADOR -->
+<section class="counter-section">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow" style="color:var(--ice)">Lugares</span><h2 style="color:#fff">¿Cuántos ya se sumaron?</h2></div>
+    <div class="counter">
+      <div class="counter__big"><span class="counter__num">7</span><span class="counter__den">/ 16 lugares</span></div>
+      <div class="counter__bar"><span style="width:44%"></span></div>
+      <p class="counter__sub">Quedan <strong>9</strong> lugares libres entre las dos casas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LAS CASAS (intro) -->
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Las casas</span>
+      <h2>Dos casas, a estrenar, en el Barrio Calfuco</h2>
+      <p style="margin:0 auto">Una grande para juntarnos todos y una más íntima con hot tub. Las dos con vista al lago.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASA 1 -->
+<section class="casa">
+  <div class="wrap">
+    <div class="casa-hero">
+      <div class="casa-hero__media"><img src="casa1/foto-01.jpg" alt="La Casa del Lago"></div>
+      <div class="casa-hero__txt">
+        <span class="eyebrow">Casa 1</span>
+        <h2>La Casa del Lago</h2>
+        <p class="casa__tag">Acceso propio a la playa · hasta 12 personas</p>
+        <p class="casa__resumen">La grande, donde nos juntamos todos: living de doble altura con hogar a leña y bajada propia a la playa del Nahuel Huapi.</p>
+        <ul class="highlights">
+          <li><span class="ic">🏖️</span>Playa propia al final del jardín</li>
+          <li><span class="ic">🔥</span>Living con hogar a leña</li>
+          <li><span class="ic">🍖</span>Parrilla techada y horno de barro</li>
+          <li><span class="ic">🛰️</span>Starlink y losa radiante</li>
+        </ul>
+      </div>
+    </div>
+    <div class="gallery--grid">
+      <img src="casa1/foto-05.jpg" alt="La Casa del Lago — foto 2">
+      <img src="casa1/foto-03.jpg" alt="La Casa del Lago — foto 3">
+      <img src="casa1/foto-02.jpg" alt="La Casa del Lago — foto 4">
+      <img src="casa1/foto-08.jpg" alt="La Casa del Lago — foto 5">
+      <img src="casa1/foto-12.jpg" alt="La Casa del Lago — foto 6">
+      <img src="casa1/foto-07.jpg" alt="La Casa del Lago — foto 7">
+    </div>
+  </div>
+</section>
+
+<!-- CASA 2 -->
+<section class="casa">
+  <div class="wrap">
+    <div class="casa-hero casa-hero--rev">
+      <div class="casa-hero__media"><img src="casa2/foto-01.jpg" alt="La Casa del Bosque"></div>
+      <div class="casa-hero__txt">
+        <span class="eyebrow">Casa 2</span>
+        <h2>La Casa del Bosque</h2>
+        <p class="casa__tag">Arquitectura orgánica · hot tub privado · 4–5 personas</p>
+        <p class="casa__resumen">La íntima, en pleno bosque: hot tub privado en el deck, hogar a leña y acceso al spa del hotel 5★ vecino.</p>
+        <ul class="highlights">
+          <li><span class="ic">♨️</span>Hot tub privado en el deck</li>
+          <li><span class="ic">🌲</span>Bosque andino con vista al lago</li>
+          <li><span class="ic">🧖</span>Spa del hotel 5★ a metros</li>
+          <li><span class="ic">🔥</span>Hogar a leña y fogón en el parque</li>
+        </ul>
+      </div>
+    </div>
+    <div class="gallery--grid">
+      <img src="casa2/foto-02.jpg" alt="La Casa del Bosque — foto 2">
+      <img src="casa2/foto-05.jpg" alt="La Casa del Bosque — foto 3">
+      <img src="casa2/foto-07.jpg" alt="La Casa del Bosque — foto 4">
+      <img src="casa2/foto-09.jpg" alt="La Casa del Bosque — foto 5">
+      <img src="casa2/foto-11.jpg" alt="La Casa del Bosque — foto 6">
+      <img src="casa2/foto-04.jpg" alt="La Casa del Bosque — foto 7">
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="ubicacion">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <span class="eyebrow" style="color:var(--ice)">El barrio</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);margin:12px 0 18px">Barrio Calfuco, Villa La Angostura</h2>
+        <p style="color:#cddde4;font-size:1.05rem">Uno de los barrios más tranquilos y exclusivos de Villa La Angostura, en pleno bosque andino patagónico, con acceso al lago Nahuel Huapi y a minutos del Cerro Bayo.</p>
+        <ul class="distancias">
+          <li><span>Cerro Bayo (RP66)</span><span class="v">7,5 km · ~15 min</span></li>
+          <li><span>Centro de Villa La Angostura</span><span class="v">~10 km</span></li>
+          <li><span>Playa del Nahuel Huapi</span><span class="v">acceso directo / 200 m</span></li>
+        </ul>
+      </div>
+      <div><img class="mapa" src="mapa.png" alt="Mapa del Barrio Calfuco, Villa La Angostura"></div>
+    </div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="rsvp" id="reservar">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">RSVP</span><h2>¿Te sumás?</h2><p style="margin:0 auto">Del mar 21 al dom 26 jul. Mandanos tu lugar por WhatsApp y te confirmamos.</p></div>
+    <div class="cta-card">
+      <p>Tocá el botón y completá el mensaje (nombre, fechas, cuántos son y comentarios). Te confirmamos a la brevedad. 🎿</p>
+      <a class="btn btn--primary wa" href="#">Reservar mi lugar por WhatsApp</a>
+      <ul class="cta-steps"><li>1 · Mandás tu mensaje</li><li>2 · Te confirmamos</li><li>3 · ¡Nos vemos en la nieve!</li></ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Ski Trip · Family &amp; Friends — Villa La Angostura, Patagonia 🇦🇷</p>
+    <p style="margin-top:8px;opacity:.7">Hecho con cariño para juntarnos en la nieve.</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lb">
+  <button class="lb-close" aria-label="Cerrar">×</button>
+  <button class="lb-btn lb-prev" aria-label="Anterior">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" aria-label="Siguiente">›</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script>
+// ── WhatsApp: poné tu número con código de país, sin + ni espacios.
+//    Argentina celular: 54 9 + característica sin 0 + número sin 15. Ej: 5491122334455
+var WA_NUMERO = "5491134831600";
+var WA_MSG = "¡Hola! Quiero sumarme al Ski Trip a Villa La Angostura (21 al 26 de julio 2026) 🎿\n\nNombre:\nLlegada:\nSalida:\nSomos (personas):\nComentarios:";
+document.querySelectorAll('.wa').forEach(function(a){
+  a.href = "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent(WA_MSG);
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+// ── Lightbox por casa
+(function(){
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCount=document.getElementById('lbCount');
+  var lista=[], idx=0;
+  function show(){ lbImg.src=lista[idx]; lbCount.textContent=(idx+1)+' / '+lista.length; }
+  function open(arr,i){ lista=arr; idx=i; lb.classList.add('open'); document.body.style.overflow='hidden'; show(); }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  function next(d){ idx=(idx+d+lista.length)%lista.length; show(); }
+  document.querySelectorAll('.casa').forEach(function(casa){
+    var imgs=Array.from(casa.querySelectorAll('img'));
+    var srcs=imgs.map(function(x){return x.src;});
+    imgs.forEach(function(img,i){ img.style.cursor='zoom-in'; img.addEventListener('click',function(){open(srcs,i);}); });
+  });
+  lb.addEventListener('click',function(e){ if(e.target===lb||e.target===lbImg) {} });
+  document.querySelector('.lb-close').addEventListener('click',close);
+  document.querySelector('.lb-prev').addEventListener('click',function(e){e.stopPropagation();next(-1);});
+  document.querySelector('.lb-next').addEventListener('click',function(e){e.stopPropagation();next(1);});
+  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open'))return; if(e.key==='Escape')close(); if(e.key==='ArrowRight')next(1); if(e.key==='ArrowLeft')next(-1); });
+})();
+</script>
+</body>
+</html>
